@@ -1,6 +1,6 @@
 # Hi 🙋‍♀️, I'm Maram Ayachi
 
-### 🚀 Junior QA Automation Engineer | Software Quality & CI/CD Specialist
+### 🚀 Junior QA Automation Engineer | Software Quality 
 
 <p align="left">
   <img src="https://img.shields.io/badge/Main_Focus-QA_Automation-blueviolet?style=for-the-badge">
