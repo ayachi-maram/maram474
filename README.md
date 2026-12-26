@@ -1,153 +1,230 @@
-# Hi, I'm Maram Ayachi 👋
+# MAR​​AM AYACHI
+### Business Analyst · Data Engineer · Information Systems
 
-### Business Analyst | Data & ERP | Information Systems
+**Turning business challenges into structured data solutions.**
 
-🎓 Master's Graduate in Information Systems Engineering & Data Science  
-📍 Tunisia
+Master's Graduate in Information Systems Engineering & Data Science (ISIDS)  
+📍 Tunisia · 🌍 Open to international opportunities
 
-I am an Information Systems and Data Science graduate interested in building data-driven solutions and improving business processes through technology.
+I work at the intersection of **business analysis, data engineering and information systems**. My experience spans data integration, business intelligence, ERP transformation, product information management and data quality.
 
-My experience combines **Data Engineering, Business Intelligence, Business Analysis and ERP systems**, with practical exposure to data integration, data modeling, product information management and information system transformation.
-
-I enjoy understanding business needs, structuring complex data and translating requirements into practical technical and functional solutions.
+I enjoy understanding how businesses operate, identifying information system challenges and translating business requirements into structured, reliable and actionable solutions.
 
 ---
 
-## 💼 Professional Experience
+## ✦ WHAT I DO
 
-### Business Analyst – ERP & Data
-**SOFABI | March 2026 – December 2026**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Contributed to the analysis and transformation of the company's information system, with a focus on ERP migration, product information management and data quality.
+### ◈ Business Analysis & ERP
 
-- **Business Process Analysis:** Studied the existing information system (AS-IS), documented business processes, identified operational limitations and contributed to defining the target solution (TO-BE).
-- **ERP & Odoo:** Participated in functional analysis and preparation for the migration towards Odoo, including product catalog structure and business requirements.
-- **PIM & Master Data Management (MDM):** Worked on product taxonomy, classification, data modeling, enrichment, product variants and completeness management.
-- **Product Data Quality:** Analyzed inconsistencies in product references, attributes and gemstone information to improve data reliability and consistency.
-- **Product Catalog Management:** Contributed to the design of product grouping and classification logic to facilitate catalog organization and management.
-- **Gemstone Data Integration:** Explored gemstone measurement calculations and integrated external supplier information through a GraphQL API using Python.
-- **Business Intelligence:** Developed interactive HTML dashboards to analyze sales, invoices, customers and product performance.
+- Business Process Analysis
+- Functional Requirements
+- AS-IS / TO-BE Analysis
+- ERP & Odoo
+- Business Process Optimization
 
-**Environment:** Odoo, Python, Pandas, SQL, Excel, GraphQL, HTML, AI-assisted development.
+</td>
+<td width="50%" valign="top">
 
-### Data Engineer – Graduation Internship
-**INODEV | January 2025 – June 2025**
+### ◈ Data Engineering
 
-Worked on a data collection and analytics solution combining website behavioral data and marketing automation.
+- ETL / ELT Pipelines
+- Data Integration
+- Data Warehousing
+- Data Transformation
+- Data Modeling
 
-- Designed an ELT data integration workflow using Airbyte to collect and centralize data in a PostgreSQL data warehouse.
-- Used dbt to transform and structure analytical data.
-- Integrated website analytics data from Amplitude and Microsoft Clarity.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Product Data Management
+
+- Product Information Management (PIM)
+- Master Data Management (MDM)
+- Product Taxonomy
+- Product Data Enrichment
+- Data Quality & Completeness
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Business Intelligence
+
+- Data Analysis
+- KPI Development
+- Interactive Dashboards
+- Business Reporting
+- Data Visualization
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 PROFESSIONAL JOURNEY
+
+### 01 — Business Analyst | ERP & Data
+**SOFABI** · March 2026 – December 2026
+
+*ERP Transformation · Product Data Management · Business Intelligence*
+
+Contributed to the analysis and transformation of an information system in the jewelry manufacturing industry, focusing on business processes, product data structuring and the transition towards Odoo.
+
+**Business & Functional Analysis**
+- Documented the existing information system and its business processes (AS-IS).
+- Identified operational limitations, data inconsistencies and functional requirements.
+- Contributed to defining the target information system and migration approach (TO-BE).
+
+**PIM & Master Data Management**
+- Worked on product catalog structuring, product taxonomy and classification.
+- Contributed to product data modeling, attribute organization and enrichment.
+- Explored product grouping and variant management to improve catalog consistency.
+- Worked on product completeness and data quality rules.
+
+**Data Integration & Analytics**
+- Developed Python-based approaches for gemstone data processing and measurement calculations.
+- Integrated external gemstone supplier information through a GraphQL API.
+- Developed interactive HTML dashboards to analyze sales, invoices, customers and product performance.
+
+<sub>**TECHNOLOGIES:** Odoo · Python · Pandas · SQL · Excel · GraphQL · HTML</sub>
+
+---
+
+### 02 — Data Engineer | Graduation Internship
+**INODEV** · January 2025 – June 2025
+
+*Data Integration · ELT · Analytics Engineering*
+
+Worked on building a data collection and analytics environment combining website behavioral data and marketing information.
+
+- Implemented ELT data integration workflows using **Airbyte** to centralize data in PostgreSQL.
+- Transformed and structured analytical datasets using **dbt**.
+- Integrated behavioral analytics from Amplitude and Microsoft Clarity.
 - Explored visitor identification using FingerprintJS.
-- Developed Power BI dashboards to monitor business KPIs and website performance.
-- Worked on marketing automation and contact segmentation using Typebot and FluentCRM, involving approximately 8,920 subscribers, 65 tags and 4 campaigns.
+- Developed Power BI dashboards to monitor website performance and business KPIs.
+- Contributed to marketing automation and contact segmentation using Typebot and FluentCRM.
 
-**Environment:** Python, SQL, Airbyte, dbt, PostgreSQL, Power BI, Amplitude, Clarity, FingerprintJS.
+**Project scale:** Approximately 8,920 subscribers, 65 tags and 4 campaigns.
 
-### Data Analyst – Graduation Internship
-**Sagemcom | January 2023 – May 2023**
+<sub>**TECHNOLOGIES:** Python · SQL · Airbyte · dbt · PostgreSQL · Power BI · Amplitude · Microsoft Clarity · Typebot</sub>
 
-Contributed to the development of a Business Intelligence solution for data consolidation and reporting.
+---
 
-- Worked on the ETL process using SQL Server Integration Services (SSIS).
-- Participated in structuring data through staging, Operational Data Store (ODS) and Data Warehouse layers.
-- Prepared and transformed data for analytical reporting.
+### 03 — Data Analyst | Graduation Internship
+**SAGEMCOM** · January 2023 – May 2023
+
+*Business Intelligence · Data Warehousing*
+
+Contributed to a Business Intelligence project focused on data consolidation, transformation and reporting.
+
+- Worked on ETL workflows using SQL Server Integration Services (SSIS).
+- Participated in the data preparation process across staging, ODS and Data Warehouse layers.
+- Prepared structured datasets for analytical reporting.
 - Developed Power BI reports and dashboards to support business analysis.
 
-**Environment:** SQL Server, SSIS, Data Warehouse, Power BI.
+<sub>**TECHNOLOGIES:** SQL Server · SSIS · Data Warehouse · Power BI</sub>
 
-### Business Intelligence Intern
-**TIS Circuits | August 2022 – September 2022**
+---
+
+### 04 — Business Intelligence Intern
+**TIS CIRCUITS** · August 2022 – September 2022
+
+*Financial Reporting · Process Automation*
 
 - Developed financial reporting solutions using QlikView and Excel.
-- Automated recurring reporting tasks, reducing report preparation time from approximately two weeks to two hours.
+- Improved recurring reporting workflows, reducing report preparation time from approximately **two weeks to two hours**.
 
-**Environment:** QlikView, Excel.
+<sub>**TECHNOLOGIES:** QlikView · Excel</sub>
 
 ---
 
-## 🏆 Achievements & Competitions
+## 🏆 ACHIEVEMENTS
 
-### MLFINHACK 2025 – 1st Place
+### 🥇 1st Place — MLFINHACK 2025
 
-**SmartFin – Stock Market Index Prediction Challenge**
+**SmartFin | Stock Market Index Prediction Challenge**
 
 - Achieved first place in a machine learning competition.
-- Applied the CRISP-DM methodology to structure the analytical process.
-- Explored and compared Logistic Regression, Random Forest and XGBoost models.
-- Worked on data preparation, feature analysis, model training and evaluation.
+- Applied the CRISP-DM methodology throughout the analytical process.
+- Explored and evaluated Logistic Regression, Random Forest and XGBoost.
+- Worked on data preparation, modeling and performance evaluation.
 
-**Technologies:** Python, Pandas, Scikit-learn, XGBoost, Machine Learning.
+<sub>**TECHNOLOGIES:** Python · Pandas · Scikit-learn · XGBoost</sub>
 
 ---
 
-## 🛠️ Technical Skills
+## ⚙️ TECHNOLOGY TOOLKIT
 
 **Programming & Data Analysis**
-- Python, SQL
-- Pandas, NumPy, Scikit-learn
-- Advanced Excel
 
-**Data Engineering & Integration**
-- Airbyte, dbt, SSIS
-- ETL / ELT, Data Warehousing
-- Data Modeling, Data Quality
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-**Business Intelligence**
-- Power BI, QlikView
-- KPI Development, Reporting, Data Visualization
+**Data Engineering & Databases**
 
-**ERP, Business Analysis & Data Management**
-- Odoo
-- Business Process Analysis (AS-IS / TO-BE)
-- Functional Requirements Analysis
-- PIM & Master Data Management
-- Product Catalog Management
-- Product Taxonomy & Classification
-- Product Data Modeling & Enrichment
+![Airbyte](https://img.shields.io/badge/Airbyte-615EFF?style=flat-square&logo=airbyte&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Databases & Development Tools**
-- PostgreSQL, SQL Server, MySQL
-- Git, GitHub, Docker
-- Jupyter Notebook, Google Colab
-- n8n
+**Business Intelligence & ERP**
 
-**Software Testing & Quality Assurance**
-- Jira, Xray, Selenium
-- Playwright, Robot Framework, Jenkins
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![QlikView](https://img.shields.io/badge/QlikView-009845?style=flat-square&logo=qlik&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Development & Quality Assurance**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 ---
 
-## 🎓 Education
+## 🎓 EDUCATION
 
-**Master's Degree in Information Systems Engineering & Data Science (ISIDS)**  
-Faculty of Economics and Management of Tunis (FSEGT)  
-University of Tunis El Manar | 2023 – 2025
+**Master's Degree — Information Systems Engineering & Data Science (ISIDS)**  
+Faculty of Economics and Management of Tunis · University of Tunis El Manar  
+2023 – 2025
 
-**Bachelor's Degree in Business Computing – Business Intelligence**  
-Faculty of Economics and Management of Tunis (FSEGT) | 2020 – 2023
-
----
-
-## 🌍 Languages
-
-- Arabic: Native
-- French: Intermediate (B1)
-- English: Intermediate (B1)
+**Bachelor's Degree — Business Computing, Business Intelligence**  
+Faculty of Economics and Management of Tunis  
+2020 – 2023
 
 ---
 
-## 🤝 Let's Connect
+## 🌐 LANGUAGES
 
-I am interested in opportunities and collaborations related to:
-
-- Data Engineering & Data Analytics
-- Business Intelligence
-- Business Analysis & ERP Systems
-- Odoo & Product Information Management
-
-📫 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+| Language | Proficiency |
+|---|---|
+| Arabic | Native |
+| French | B1 · Intermediate |
+| English | B1 · Intermediate |
 
 ---
 
-*Bridging business needs, information systems and data-driven solutions.*
+## 🤝 LET'S CONNECT
+
+Interested in collaborating on data projects, information systems transformation, business intelligence and ERP solutions.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+
+---
+
+<p align="center">
+  <i>Business understanding. Data intelligence. Meaningful solutions.</i>
+</p>
